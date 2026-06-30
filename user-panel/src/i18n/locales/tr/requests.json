@@ -1,0 +1,27 @@
+{
+  "listTitle": "Taleplerim",
+  "listSubtitle": "Oluşturduğunuz talepleri görüntüleyin",
+  "newRequest": "+ Yeni Talep",
+  "filterAria": "Durum filtresi",
+  "loading": "Talepler yükleniyor...",
+  "emptyAll": "Henüz talep oluşturmadınız.",
+  "emptyFiltered": "Bu durumda talep bulunamadı.",
+  "createTitle": "Talep Oluştur",
+  "createSubtitle": "Yeni bir görev talebi gönderin",
+  "fieldTitle": "Başlık",
+  "fieldTitlePlaceholder": "Örn: VPN erişimi açılması",
+  "fieldDescription": "Açıklama",
+  "fieldDescriptionPlaceholder": "Talebinizi detaylı açıklayın...",
+  "fieldPriority": "Öncelik",
+  "fieldCategory": "Kategori",
+  "submit": "Talebi Gönder",
+  "createdSuccess": "Talebiniz başarıyla oluşturuldu.",
+  "validation": {
+    "titleRequired": "Başlık zorunludur.",
+    "titleMin": "Başlık en az 3 karakter olmalıdır.",
+    "descriptionRequired": "Açıklama zorunludur.",
+    "descriptionMin": "Açıklama en az 10 karakter olmalıdır.",
+    "priorityRequired": "Öncelik seçimi zorunludur.",
+    "categoryRequired": "Kategori seçimi zorunludur."
+  }
+}

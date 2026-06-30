@@ -1,0 +1,47 @@
+.switcher {
+  display: inline-flex;
+  gap: 0.125rem;
+  padding: 0.2rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  background: #f1f5f9;
+}
+
+.button {
+  min-width: 2.35rem;
+  padding: 0.4rem 0.65rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover:not(.active) {
+    color: #334155;
+    background: rgb(255 255 255 / 70%);
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px rgb(79 70 229 / 35%);
+  }
+}
+
+.active {
+  background: #ffffff;
+  color: #4f46e5;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 10%);
+}
+
+.compact .button {
+  min-width: 2rem;
+  padding: 0.32rem 0.55rem;
+  font-size: 0.7rem;
+}

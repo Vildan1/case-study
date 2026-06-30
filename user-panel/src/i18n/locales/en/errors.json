@@ -1,0 +1,9 @@
+{
+  "loginFailed": "Sign in failed. Please try again.",
+  "loginInvalid": "Invalid email or password.",
+  "sessionNotFound": "User session not found.",
+  "dashboardLoadFailed": "Failed to load dashboard data.",
+  "requestsLoadFailed": "Failed to load requests.",
+  "createFailed": "Failed to create request.",
+  "generic": "Something went wrong."
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "TaskFlow",
+  "tagline": "Admin Panel",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "dashboard": "Dashboard",
+  "pending": "Pending Requests",
+  "allTasks": "All Requests",
+  "users": "User Management",
+  "logout": "Sign Out",
+  "admin": "Admin"
+}

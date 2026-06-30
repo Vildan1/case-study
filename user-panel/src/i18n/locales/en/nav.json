@@ -1,0 +1,10 @@
+{
+  "brand": "TaskFlow",
+  "tagline": "Employee Panel",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "dashboard": "Dashboard",
+  "createRequest": "Create Request",
+  "myRequests": "My Requests",
+  "logout": "Sign Out"
+}

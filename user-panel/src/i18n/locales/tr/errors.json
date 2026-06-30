@@ -1,0 +1,9 @@
+{
+  "loginFailed": "Giriş yapılamadı. Lütfen tekrar deneyin.",
+  "loginInvalid": "Geçersiz email veya şifre.",
+  "sessionNotFound": "Kullanıcı oturumu bulunamadı.",
+  "dashboardLoadFailed": "Dashboard verileri yüklenemedi.",
+  "requestsLoadFailed": "Talepler yüklenemedi.",
+  "createFailed": "Talep oluşturulamadı.",
+  "generic": "Bir hata oluştu."
+}

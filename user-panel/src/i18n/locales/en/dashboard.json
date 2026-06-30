@@ -1,0 +1,19 @@
+{
+  "title": "Dashboard",
+  "loading": "Loading dashboard...",
+  "welcome": "Welcome",
+  "welcomeUser": "Welcome, {{name}}",
+  "statsAria": "Request statistics",
+  "statsTotal": "Total Requests",
+  "statsPending": "Pending",
+  "statsApproved": "Approved",
+  "statsRejected": "Rejected",
+  "recentTitle": "Recent Requests",
+  "viewAll": "View all",
+  "empty": "You haven't created any requests yet.",
+  "tableTitle": "Title",
+  "tableCategory": "Category",
+  "tablePriority": "Priority",
+  "tableStatus": "Status",
+  "tableDate": "Date"
+}

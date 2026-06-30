@@ -1,0 +1,36 @@
+{
+  "title": "Kullanıcı Yönetimi",
+  "subtitle": "Admin paneli kullanıcılarını yönetin",
+  "newUser": "+ Yeni Kullanıcı",
+  "loading": "Kullanıcılar yükleniyor...",
+  "tableName": "Ad",
+  "tableEmail": "Email",
+  "tableRole": "Rol",
+  "tableActions": "İşlem",
+  "edit": "Düzenle",
+  "delete": "Sil",
+  "cannotDeleteSelf": "Kendi hesabınızı silemezsiniz",
+  "editTitle": "Kullanıcı Düzenle",
+  "createTitle": "Yeni Kullanıcı",
+  "fieldName": "Ad",
+  "fieldEmail": "Email",
+  "fieldPassword": "Şifre",
+  "fieldPasswordOptional": "Yeni Şifre (opsiyonel)",
+  "fieldRole": "Rol",
+  "deleteTitle": "Kullanıcıyı Sil",
+  "deleteMessage": "\"{{name}}\" kullanıcısını silmek istediğinize emin misiniz?",
+  "createdSuccess": "Kullanıcı oluşturuldu.",
+  "updatedSuccess": "Kullanıcı güncellendi.",
+  "deletedSuccess": "Kullanıcı silindi.",
+  "validation": {
+    "nameRequired": "Ad zorunludur.",
+    "emailRequired": "Email zorunludur.",
+    "passwordRequired": "Şifre zorunludur.",
+    "roleRequired": "Rol zorunludur."
+  },
+  "roles": {
+    "Admin": "Admin",
+    "Moderator": "Moderator",
+    "Viewer": "Viewer"
+  }
+}

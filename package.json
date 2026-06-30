@@ -1,0 +1,26 @@
+{
+  "name": "case-study",
+  "version": "1.0.0",
+  "description": "Task Approval System - User and Admin panels",
+  "private": true,
+  "scripts": {
+    "api": "node api/server.mjs",
+    "user": "npm run dev --prefix user-panel -- --port 3000",
+    "admin": "npm run dev --prefix admin-panel -- --port 3001",
+    "dev": "concurrently -n api,user,admin -c blue,green,magenta \"npm run api\" \"npm run user\" \"npm run admin\"",
+    "test": "npm run test --prefix user-panel && npm run test --prefix admin-panel"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "8.2.2"
+  },
+  "dependencies": {
+    "@tinyhttp/app": "^2.4.0",
+    "@tinyhttp/cors": "^2.0.1",
+    "lowdb": "^7.0.1",
+    "milliparsec": "^4.0.0"
+  },
+  "packageManager": "yarn@4.6.0+sha512.5383cc12567a95f1d668fbe762dfe0075c595b4bfff433be478dbbe24e05251a8e8c3eb992a986667c1d53b6c3a9c85b8398c35a960587fbd9fa3a0915406728"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Dashboard",
+  "loading": "Dashboard yükleniyor...",
+  "welcome": "Hoş geldin",
+  "welcomeUser": "Hoş geldin, {{name}}",
+  "statsAria": "Talep istatistikleri",
+  "statsPending": "Bekleyen Talep",
+  "statsApprovedToday": "Bugün Onaylanan",
+  "statsRejectedToday": "Bugün Reddedilen",
+  "priorityDistribution": "Öncelik Dağılımı"
+}

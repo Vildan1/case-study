@@ -1,0 +1,14 @@
+{
+  "title": "Tüm Talepler",
+  "subtitle": "Tüm durumlardaki talepleri görüntüleyin",
+  "filterStatus": "Durum",
+  "filterPriority": "Öncelik",
+  "filterCategory": "Kategori",
+  "loading": "Talepler yükleniyor...",
+  "empty": "Talep bulunamadı.",
+  "tableTitle": "Başlık",
+  "tableRequester": "Talep Sahibi",
+  "tablePriority": "Öncelik",
+  "tableStatus": "Durum",
+  "tableDate": "Tarih"
+}

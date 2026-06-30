@@ -1,0 +1,25 @@
+{
+  "priority": {
+    "low": "Low",
+    "normal": "Normal",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "status": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  },
+  "category": {
+    "Teknik Destek": "Technical Support",
+    "İzin Talebi": "Leave Request",
+    "Satın Alma": "Procurement",
+    "Diğer": "Other"
+  },
+  "detailTitle": "Request Details",
+  "detailCategory": "Category",
+  "detailCreatedAt": "Created",
+  "detailReviewedAt": "Reviewed",
+  "detailDescription": "Description",
+  "rejectionPrefix": "Rejection reason: {{reason}}"
+}

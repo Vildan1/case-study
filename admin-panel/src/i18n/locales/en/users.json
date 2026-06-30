@@ -1,0 +1,36 @@
+{
+  "title": "User Management",
+  "subtitle": "Manage admin panel users",
+  "newUser": "+ New User",
+  "loading": "Loading users...",
+  "tableName": "Name",
+  "tableEmail": "Email",
+  "tableRole": "Role",
+  "tableActions": "Actions",
+  "edit": "Edit",
+  "delete": "Delete",
+  "cannotDeleteSelf": "You cannot delete your own account",
+  "editTitle": "Edit User",
+  "createTitle": "New User",
+  "fieldName": "Name",
+  "fieldEmail": "Email",
+  "fieldPassword": "Password",
+  "fieldPasswordOptional": "New Password (optional)",
+  "fieldRole": "Role",
+  "deleteTitle": "Delete User",
+  "deleteMessage": "Are you sure you want to delete \"{{name}}\"?",
+  "createdSuccess": "User created.",
+  "updatedSuccess": "User updated.",
+  "deletedSuccess": "User deleted.",
+  "validation": {
+    "nameRequired": "Name is required.",
+    "emailRequired": "Email is required.",
+    "passwordRequired": "Password is required.",
+    "roleRequired": "Role is required."
+  },
+  "roles": {
+    "Admin": "Admin",
+    "Moderator": "Moderator",
+    "Viewer": "Viewer"
+  }
+}

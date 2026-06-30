@@ -1,0 +1,19 @@
+{
+  "title": "Dashboard",
+  "loading": "Dashboard yükleniyor...",
+  "welcome": "Hoş geldin",
+  "welcomeUser": "Hoş geldin, {{name}}",
+  "statsAria": "Talep istatistikleri",
+  "statsTotal": "Toplam Talep",
+  "statsPending": "Bekleyen",
+  "statsApproved": "Onaylanan",
+  "statsRejected": "Reddedilen",
+  "recentTitle": "Son Talepler",
+  "viewAll": "Tümünü gör",
+  "empty": "Henüz talep oluşturmadınız.",
+  "tableTitle": "Başlık",
+  "tableCategory": "Kategori",
+  "tablePriority": "Öncelik",
+  "tableStatus": "Durum",
+  "tableDate": "Tarih"
+}

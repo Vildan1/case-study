@@ -1,0 +1,25 @@
+{
+  "priority": {
+    "low": "Düşük",
+    "normal": "Normal",
+    "high": "Yüksek",
+    "urgent": "Acil"
+  },
+  "status": {
+    "pending": "Bekliyor",
+    "approved": "Onaylandı",
+    "rejected": "Reddedildi"
+  },
+  "category": {
+    "Teknik Destek": "Teknik Destek",
+    "İzin Talebi": "İzin Talebi",
+    "Satın Alma": "Satın Alma",
+    "Diğer": "Diğer"
+  },
+  "detailTitle": "Talep Detayı",
+  "detailCategory": "Kategori",
+  "detailCreatedAt": "Oluşturulma",
+  "detailReviewedAt": "İşlem Tarihi",
+  "detailDescription": "Açıklama",
+  "rejectionPrefix": "Red sebebi: {{reason}}"
+}

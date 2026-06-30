@@ -1,0 +1,14 @@
+{
+  "loginFailed": "Sign in failed. Please try again.",
+  "loginInvalid": "Invalid email or password.",
+  "loginRejected": "Sign in failed.",
+  "generic": "Something went wrong.",
+  "statsLoadFailed": "Could not load statistics.",
+  "usersLoadFailed": "Could not load users.",
+  "requestsLoadFailed": "Could not load requests.",
+  "approveFailed": "Approval failed.",
+  "rejectFailed": "Rejection failed.",
+  "userCreateFailed": "Could not create user.",
+  "userUpdateFailed": "Could not update user.",
+  "userDeleteFailed": "Could not delete user."
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "TaskFlow",
+  "tagline": "Yönetici Paneli",
+  "openMenu": "Menüyü aç",
+  "closeMenu": "Menüyü kapat",
+  "dashboard": "Dashboard",
+  "pending": "Bekleyen Talepler",
+  "allTasks": "Tüm Talepler",
+  "users": "Kullanıcı Yönetimi",
+  "logout": "Çıkış",
+  "admin": "Yönetici"
+}

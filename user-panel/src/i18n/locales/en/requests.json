@@ -1,0 +1,27 @@
+{
+  "listTitle": "My Requests",
+  "listSubtitle": "View your submitted requests",
+  "newRequest": "+ New Request",
+  "filterAria": "Status filter",
+  "loading": "Loading requests...",
+  "emptyAll": "You haven't created any requests yet.",
+  "emptyFiltered": "No requests found for this status.",
+  "createTitle": "Create Request",
+  "createSubtitle": "Submit a new task request",
+  "fieldTitle": "Title",
+  "fieldTitlePlaceholder": "e.g. VPN access request",
+  "fieldDescription": "Description",
+  "fieldDescriptionPlaceholder": "Describe your request in detail...",
+  "fieldPriority": "Priority",
+  "fieldCategory": "Category",
+  "submit": "Submit Request",
+  "createdSuccess": "Your request was created successfully.",
+  "validation": {
+    "titleRequired": "Title is required.",
+    "titleMin": "Title must be at least 3 characters.",
+    "descriptionRequired": "Description is required.",
+    "descriptionMin": "Description must be at least 10 characters.",
+    "priorityRequired": "Priority is required.",
+    "categoryRequired": "Category is required."
+  }
+}

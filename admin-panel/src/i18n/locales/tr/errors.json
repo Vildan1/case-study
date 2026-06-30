@@ -1,0 +1,14 @@
+{
+  "loginFailed": "Giriş yapılamadı. Lütfen tekrar deneyin.",
+  "loginInvalid": "Geçersiz email veya şifre.",
+  "loginRejected": "Giriş başarısız.",
+  "generic": "Bir hata oluştu.",
+  "statsLoadFailed": "İstatistikler yüklenemedi.",
+  "usersLoadFailed": "Kullanıcılar yüklenemedi.",
+  "requestsLoadFailed": "Talepler yüklenemedi.",
+  "approveFailed": "Onaylama başarısız.",
+  "rejectFailed": "Reddetme başarısız.",
+  "userCreateFailed": "Kullanıcı oluşturulamadı.",
+  "userUpdateFailed": "Kullanıcı güncellenemedi.",
+  "userDeleteFailed": "Kullanıcı silinemedi."
+}

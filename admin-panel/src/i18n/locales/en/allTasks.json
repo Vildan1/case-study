@@ -1,0 +1,14 @@
+{
+  "title": "All Requests",
+  "subtitle": "View requests in all statuses",
+  "filterStatus": "Status",
+  "filterPriority": "Priority",
+  "filterCategory": "Category",
+  "loading": "Loading requests...",
+  "empty": "No requests found.",
+  "tableTitle": "Title",
+  "tableRequester": "Requester",
+  "tablePriority": "Priority",
+  "tableStatus": "Status",
+  "tableDate": "Date"
+}
